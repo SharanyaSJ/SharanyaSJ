@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="Make intelligence useful">
+<defs><linearGradient id="dark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#49372d"/><stop offset="1" stop-color="#241c17"/></linearGradient></defs>
+<rect width="1200" height="130" rx="24" fill="url(#dark)"/>
+<g fill="none" stroke="#b99461" opacity=".7"><circle cx="90" cy="65" r="35"/><circle cx="90" cy="65" r="22"/><path d="M90 20V110M45 65H135"/></g>
+<text x="600" y="60" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#fbf5eb">Make intelligence useful.</text>
+<text x="600" y="91" text-anchor="middle" font-family="Arial" font-size="12" letter-spacing="3" fill="#d4bd99">SHARANYA S J  ·  APPLIED AI</text>
+</svg>

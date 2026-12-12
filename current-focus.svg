@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Current professional focus">
+<rect width="1200" height="190" rx="24" fill="#e8ddce"/>
+<text x="34" y="38" font-family="Arial" font-size="13" letter-spacing="3" fill="#8b6b48">CURRENT DIRECTION</text>
+<g font-family="Arial" fill="#3d2e25">
+ <g transform="translate(34 70)"><circle cx="12" cy="9" r="9" fill="#a98455"/><text x="35" y="15" font-size="19" font-weight="700">BUILDING</text><text x="0" y="52" font-size="15" fill="#6d5a49">Practical AI agents &amp; automation workflows</text></g>
+ <path d="M395 65V155" stroke="#c4ae91"/>
+ <g transform="translate(435 70)"><circle cx="12" cy="9" r="9" fill="#a98455"/><text x="35" y="15" font-size="19" font-weight="700">EXPLORING</text><text x="0" y="52" font-size="15" fill="#6d5a49">LLM applications, RAG &amp; orchestration</text></g>
+ <path d="M800 65V155" stroke="#c4ae91"/>
+ <g transform="translate(840 70)"><circle cx="12" cy="9" r="9" fill="#a98455"/><text x="35" y="15" font-size="19" font-weight="700">OPEN TO</text><text x="0" y="52" font-size="15" fill="#6d5a49">Applied AI &amp; Agentic AI opportunities</text></g>
+</g></svg>
