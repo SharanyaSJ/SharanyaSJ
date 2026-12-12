@@ -22,7 +22,7 @@
 
 ## 01 / About
 
-I’m an 2026 Artificial Intelligence and Data Science graduate focused on the intersection of **Agentic AI, Intelligent systems, and Product innovation**.
+I’m an Artificial Intelligence and Data Science graduate focused on the intersection of **Agentic AI, Intelligent systems, and Product innovation**.
 
 I’m interested in building AI agents, exploring LLM-powered applications, and designing practical automation workflows that simplify complex tasks. I enjoy combining AI capabilities with creative, product-oriented problem-solving to create solutions that are useful, intuitive, and impactful.
 
