@@ -1,65 +1,69 @@
-# Sharanya S J
+<div align="center">
 
-### AI Engineer | Agentic AI | Building AI Agents
+<img src="assets/hero.svg?v=2" width="100%" alt="Sharanya S J — Agentic AI and Intelligent Automation">
 
-Building intelligent systems that turn complex business processes into practical AI-powered solutions.
+<br>
 
-I am an Artificial Intelligence and Data Science graduate interested in developing AI agents, intelligent automation workflows, and applied machine learning solutions.
+**AI ENGINEER · AGENTIC AI · INTELLIGENT AUTOMATION**
 
-My focus is on bridging AI capabilities with real-world applications through practical experimentation, structured problem-solving, and continuous building.
+<br>
 
----
+[LinkedIn](https://www.linkedin.com/in/sharanya-ai) &nbsp;·&nbsp; [GitHub](https://github.com/SharanyaSJ) &nbsp;·&nbsp; `sharanyasj5@gmail.com`
 
-### AREAS OF FOCUS
-
-- **Agentic AI:** AI agents, multi-agent systems, orchestration and workflow design.
-- **Generative AI:** LLM applications, prompt engineering and Retrieval-Augmented Generation.
-- **Intelligent Automation:** Business process automation and document intelligence.
-- **Applied Machine Learning:** Predictive modelling, anomaly detection and deep learning.
-- **Industrial AI:** Process modelling, forecasting and intelligent control systems.
-
-### TECHNICAL TOOLKIT
-
-**Languages:** Python
-
-**Machine Learning:** Scikit-learn, TensorFlow, Keras
-
-**Data & Analytics:** Pandas, NumPy, Matplotlib
-
-**AI & Automation:** Agent Orchestration, Prompt Engineering, Kogo OS, Workflow Design
-
-**Development Tools:** Git, GitHub, VS Code, Jupyter Notebook
-
-### SELECTED PROJECTS
-
-**01 | Contract-to-Invoice Automation Agent**
-
-Designed an AI-powered workflow to process contract information, apply business rules and support invoice validation.
-
-**02 | Insurance Policy Scrutiny Agent**
-
-Developed an agent-based approach for insurance document scrutiny, policy analysis and compliance checks.
-
-**03 | CNN-LSTM Reactor Temperature Forecasting**
-
-Applied deep learning techniques to forecast industrial reactor temperature behaviour.
-
-**04 | AI-Based Malware Anomaly Detection**
-
-Explored machine learning approaches for identifying unusual network activity and potential security threats.
-
-### EXPERIENCE & BACKGROUND
-
-- AI & Cybersecurity Internship — Nihon Communication Solutions
-- Research Internship — Manipal Institute of Technology
-- B.Tech in Artificial Intelligence and Data Science — Nandha Engineering College
-
-
-### CONNECT
-
-[LinkedIn] 
-https://www.linkedin.com/in/sharanya-ai 
+</div>
 
 ---
 
-*Interested in building intelligent, useful and impactful AI solutions.*
+<div align="center">
+
+*Thoughtful technology. Practical intelligence. Useful outcomes.*
+
+</div>
+
+## 01 / About
+
+I’m an 2026 Artificial Intelligence and Data Science graduate focused on the intersection of **Agentic AI, Intelligent systems, and Product innovation**.
+
+I’m interested in building AI agents, exploring LLM-powered applications, and designing practical automation workflows that simplify complex tasks. I enjoy combining AI capabilities with creative, product-oriented problem-solving to create solutions that are useful, intuitive, and impactful.
+
+I’m particularly drawn to how emerging AI capabilities can evolve into meaningful products and smarter ways of working.
+
+<img src="assets/focus.svg?v=2" width="100%" alt="Focus areas: Agentic AI · Multi-Agent Systems · LLM Applications · Automation · Applied AI · AI Product Innovation">
+
+## 02 / Selected projects
+
+| Project | Overview | Repository |
+|:--|:--|:--|
+| **Contract-to-Invoice Automation Agent** | AI-powered workflow for contract information processing, business-rule application, and invoice validation. | [Explore ↗](https://github.com/SharanyaSJ/contract-to-invoice-agent) |
+| **Insurance Policy Scrutiny Agent** | Agent-based document scrutiny for policy analysis, compliance checks, and deviation identification. | [Explore ↗](https://github.com/SharanyaSJ/insurance-policy-scrutiny-agent) |
+
+
+## 03 / Technical toolkit
+
+<img src="assets/toolkit.svg?v=2" width="100%" alt="Technical toolkit">
+
+- **Programming:** Python
+- **Machine Learning:** Scikit-learn, TensorFlow, Keras
+- **Data & Analytics:** Pandas, NumPy, Matplotlib
+- **AI & Automation:** Agent orchestration, prompt engineering, workflow design, Kogo OS
+- **Development:** Git, GitHub, VS Code, Jupyter Notebook, Google Collab
+
+## 04 / Experience & education
+
+**AI & Cybersecurity Intern** — Nihon Communication Solutions Pvt Ltd, Bengaluru, Karnataka 
+**Research Intern** — Manipal Institute of Technology, Manipal, Udupi, Karnataka
+**B.Tech, Artificial Intelligence and Data Science** — Nandha Engineering College, Erode, TamilNadu · 2026
+
+<img src="assets/current-focus.svg?v=2" width="100%" alt="Current professional focus">
+
+## 05 / Connect
+
+I’m interested in opportunities across **Agentic AI Solutions, Applied AI, Product and Automation**.
+
+- LinkedIn: (https://www.linkedin.com/in/sharanya-ai)
+- GitHub: (https://github.com/SharanyaSJ)
+- Email: `sharanyasj5@gmail.com` — 
+
+<div align="center">
+<img src="assets/signoff.svg?v=2" width="100%" alt="Make intelligence useful">
+</div>
