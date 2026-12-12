@@ -4,8 +4,6 @@
 
 <br>
 
-**AI ENGINEER · AGENTIC AI · INTELLIGENT AUTOMATION**
-
 <br>
 
 [LinkedIn](https://www.linkedin.com/in/sharanya-ai) &nbsp;·&nbsp; [GitHub](https://github.com/SharanyaSJ) &nbsp;·&nbsp; `sharanyasj5@gmail.com`
@@ -18,6 +16,7 @@
 
 "Innovation distinguishes between a leader and a follower."
 — Steve Jobs
+
 *Driven by curiosity. Defined by purpose. Inspired by possibility.*
 
 </div>
@@ -32,7 +31,7 @@ I’m particularly drawn to how emerging AI capabilities can evolve into meaning
 
 <img src="focus.svg?v=2" width="100%" alt="Focus areas: Agentic AI · Multi-Agent Systems · LLM Applications · Automation · Applied AI · AI Product Innovation">
 
-## 02 / Selected projects
+## 02 / Projects
 
 | Project | Overview | Repository |
 |:--|:--|:--|
@@ -41,8 +40,6 @@ I’m particularly drawn to how emerging AI capabilities can evolve into meaning
 
 
 ## 03 / Technical toolkit
-
-<img src="toolkit.svg?v=2" width="100%" alt="Technical toolkit">
 
 - **Programming:** Python
 - **Machine Learning:** Scikit-learn, TensorFlow, Keras
@@ -53,7 +50,9 @@ I’m particularly drawn to how emerging AI capabilities can evolve into meaning
 ## 04 / Experience & education
 
 **AI & Cybersecurity Intern** — Nihon Communication Solutions Pvt Ltd, Bengaluru, Karnataka 
+
 **Research Intern** — Manipal Institute of Technology, Manipal, Udupi, Karnataka
+
 **B.Tech, Artificial Intelligence and Data Science** — Nandha Engineering College, Erode, TamilNadu · 2026
 
 <img src="current-focus.svg?v=2" width="100%" alt="Current professional focus">
