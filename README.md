@@ -39,7 +39,7 @@ I’m particularly drawn to how emerging AI capabilities can evolve into meaning
 | **Insurance Policy Scrutiny Agent** | Agent-based document scrutiny for policy analysis, compliance checks, and deviation identification. | [Explore ↗](https://github.com/SharanyaSJ/insurance-policy-scrutiny-agent) |
 
 
-## 03 / Technical toolkit
+## 03 / Tech Stacks
 
 - **Programming:** Python
 - **Machine Learning:** Scikit-learn, TensorFlow, Keras
@@ -51,7 +51,9 @@ I’m particularly drawn to how emerging AI capabilities can evolve into meaning
 
 **AI & Cybersecurity Intern** — Nihon Communication Solutions Pvt Ltd, Bengaluru, Karnataka 
 
-**Research Intern** — Manipal Institute of Technology, Manipal, Udupi, Karnataka
+**AI Research Intern** — Manipal Institute of Technology, Manipal, Udupi, Karnataka
+
+**Arinox AI** - Bengaluru, Karnataka ( AI Agent Intren Freelance )
 
 **B.Tech, Artificial Intelligence and Data Science** — Nandha Engineering College, Erode, TamilNadu · 2026
 
@@ -62,7 +64,6 @@ I’m particularly drawn to how emerging AI capabilities can evolve into meaning
 I’m interested in opportunities across **Agentic AI Solutions, Applied AI, Product and Automation**.
 
 - LinkedIn: (https://www.linkedin.com/in/sharanya-ai)
-- GitHub: (https://github.com/SharanyaSJ)
 - Email: `sharanyasj5@gmail.com` — 
 
 <div align="center">
