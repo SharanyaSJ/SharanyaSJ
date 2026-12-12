@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg?v=2" width="100%" alt="Sharanya S J — Agentic AI and Intelligent Automation">
+<img src="hero.svg?v=2" width="100%" alt="Sharanya S J — Agentic AI and Intelligent Automation">
 
 <br>
 
@@ -14,9 +14,11 @@
 
 ---
 
-<div align="center">
+<div align="center"> 
 
-*Thoughtful technology. Practical intelligence. Useful outcomes.*
+"Innovation distinguishes between a leader and a follower."
+— Steve Jobs
+*Driven by curiosity. Defined by purpose. Inspired by possibility.*
 
 </div>
 
@@ -28,7 +30,7 @@ I’m interested in building AI agents, exploring LLM-powered applications, and 
 
 I’m particularly drawn to how emerging AI capabilities can evolve into meaningful products and smarter ways of working.
 
-<img src="assets/focus.svg?v=2" width="100%" alt="Focus areas: Agentic AI · Multi-Agent Systems · LLM Applications · Automation · Applied AI · AI Product Innovation">
+<img src="focus.svg?v=2" width="100%" alt="Focus areas: Agentic AI · Multi-Agent Systems · LLM Applications · Automation · Applied AI · AI Product Innovation">
 
 ## 02 / Selected projects
 
@@ -40,7 +42,7 @@ I’m particularly drawn to how emerging AI capabilities can evolve into meaning
 
 ## 03 / Technical toolkit
 
-<img src="assets/toolkit.svg?v=2" width="100%" alt="Technical toolkit">
+<img src="toolkit.svg?v=2" width="100%" alt="Technical toolkit">
 
 - **Programming:** Python
 - **Machine Learning:** Scikit-learn, TensorFlow, Keras
@@ -54,7 +56,7 @@ I’m particularly drawn to how emerging AI capabilities can evolve into meaning
 **Research Intern** — Manipal Institute of Technology, Manipal, Udupi, Karnataka
 **B.Tech, Artificial Intelligence and Data Science** — Nandha Engineering College, Erode, TamilNadu · 2026
 
-<img src="assets/current-focus.svg?v=2" width="100%" alt="Current professional focus">
+<img src="current-focus.svg?v=2" width="100%" alt="Current professional focus">
 
 ## 05 / Connect
 
@@ -65,5 +67,5 @@ I’m interested in opportunities across **Agentic AI Solutions, Applied AI, Pro
 - Email: `sharanyasj5@gmail.com` — 
 
 <div align="center">
-<img src="assets/signoff.svg?v=2" width="100%" alt="Make intelligence useful">
+<img src="signoff.svg?v=2" width="100%" alt="Make intelligence useful">
 </div>
